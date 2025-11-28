@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StudyBuddy_74</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #f9f9f9; }
+    h1 { color: #2c3e50; }
+    .footer { margin-top: 30px; color: #7f8c8d; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>📚 StudyBuddy_74</h1>
+  <p>一个轻量级大学生学习管理工具</p>
+  <p>学号：74 | GitHub: <a href="https://github.com/g76543wa/StudyBuddy_74" target="_blank">g76543wa/StudyBuddy_74</a></p>
+  
+  <div class="footer">
+    本项目为课程期末考查作品，采用 MIT 许可证。
+  </div>
+</body>
+</html>
